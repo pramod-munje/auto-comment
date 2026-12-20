@@ -30,7 +30,7 @@ const CONFIG = {
     // Visual settings
     snakeColor: "#34d399",
     snakeHeadColor: "#86efac",
-    foodColor: "#ef4444",
+    foodColor: "#f43f5e",
     backgroundColor: "#0a0a12",
     gridColor: "#15151f",
 
