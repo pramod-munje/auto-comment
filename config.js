@@ -14,7 +14,7 @@ const CONFIG = {
     initialSpeed: 150,
     speedIncrement: 7,
     minSpeed: 40,
-    initialLength: 4,
+    initialLength: 2,
 
     // Scoring
     pointsPerFood: 20,
